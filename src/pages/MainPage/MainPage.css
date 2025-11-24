@@ -1,0 +1,16 @@
+#main-page {
+	height: 100%;
+	padding: 90px;
+	background-color: #f5f5f5;
+}
+
+.description-container,
+.articles-container {
+	margin-bottom: 20px;
+}
+
+.statistic-container {
+	display: flex;
+	gap: 30px;
+	justify-content: center;
+}
